@@ -39,3 +39,39 @@ What this taught me:
 
 Videos: media/sim_pusht_success.mp4 and media/sim_pusht_fail.mp4
 (both kept on purpose — failures are data, not shame).
+
+## Day 3 — Dec 30, 2026: New machine, real arms, first calibration 🦾
+
+Big day. The correct SO-ARM101 kit finally arrived (assembled: white
+follower + black leader + camera — after the wrong-kit adventure, always
+check the SKU before checkout). Physically set both arms up following a
+setup video.
+
+Also: fresh computer (Windows, ASUS Zenbook 14), so the whole toolchain
+had to be rebuilt: Miniforge + Python 3.10 + LeRobot 0.4.4 + the Feetech
+servo driver (same versions as the old Mac — same recipes, new kitchen).
+
+First contact: each arm shows up as a "COM port" (Windows' name for a USB
+gadget). Pinged the follower on COM7 — all 6 motors answered with their
+factory-set IDs (1-6). The kit comes pre-configured, so the motor-ID
+setup step could be skipped.
+
+Calibrated BOTH arms (homing offsets + min/max range per joint — teaching
+the computer where each joint's "middle" and "ends" are). Honest log: the
+follower took 3 attempts. Attempt 1: wiggled too shy (shoulder covered 3%
+of its range). Attempt 2: joint-by-joint coaching, better but the wrist
+never moved in its window. Attempt 3: live on-screen scoreboard showing
+MIN/NOW/MAX per joint — that worked. Lesson: calibration quality is
+visible in the numbers immediately; ranges don't lie.
+
+Next: teleoperation — move the black leader arm by hand and the white
+follower copies it live. This is how demonstration data gets recorded.
+
+## Day 4 — Jan 1, 2027: GitHub plumbing + the daily green square 🟩
+
+Set up git on the new PC: fresh SSH key, cloned the project repos.
+Also formalizing the daily-commit habit: one REAL commit per day (devlog
+line, radar note, progress — never empty filler). A streak of honest days
+beats a streak of green squares with nothing behind them.
+
+新年快乐 — first commit of 2027.
